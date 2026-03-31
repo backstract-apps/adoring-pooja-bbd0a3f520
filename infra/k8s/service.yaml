@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: adoring-pooja-bbd0a3f520-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: adoring-pooja-bbd0a3f520
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
